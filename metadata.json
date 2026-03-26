@@ -1,0 +1,5 @@
+{
+  "name": "LLM Arena Comparator",
+  "description": "Side-by-side comparison of Claude, Gemini, and GPT-4 with performance metrics and automated evaluation.",
+  "requestFramePermissions": []
+}
